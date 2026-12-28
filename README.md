@@ -1,89 +1,58 @@
+EMCON DIGITAL DESIGN
 
+Professional Website Templates & Digital Design Services
 
-# EMCON DIGITAL DESIGN
-## Personal Portfolio Website Template
+Welcome to EMCON DIGITAL DESIGN — a collection of modern, responsive, and customizable website templates designed for freelancers, professionals, creators, and businesses.
 
-A professional, responsive personal portfolio website template designed for freelancers, professionals, creatives, and job seekers.
+Website Templates
 
-### Features
-- Premium black-and-gold design
-- Mobile-friendly responsive layout
-- About Me section
-- Skills showcase
-- Featured projects
-- Contact information
-- Mobile navigation menu
-- Automatic copyright year
-- Easy HTML and CSS customization
-- No paid plugins or subscriptions required
+1. Personal Portfolio Website
 
-### Folder Structure
+A professional portfolio template for freelancers, job seekers, designers, and professionals.
 
-```text
-emcon-digital-design/
-├── index.html
-├── README.md
-└── css/
-    └── style.css
-```
+Live Preview:
+https://emelweb.github.io/emcon-digital-design/
 
-### How to Customize
+2. Business Website
 
-**1. Edit Your Name**
+A clean and professional website template for small businesses and service providers.
 
-Open `index.html` and find `[CLIENT NAME]`. Replace it with the client's actual name.
+Live Preview:
+https://emelweb.github.io/emcon-digital-design/templates/business/
 
-**2. Edit Your Introduction**
+3. Landing Page
 
-Find the hero introduction and About Me section. Replace the sample text with the client's professional background.
+A focused landing page template for products, services, promotions, and campaigns.
 
-**3. Update Skills**
+Live Preview:
+https://emelweb.github.io/emcon-digital-design/templates/landing/
 
-Edit the four skill cards with the client's actual skills and descriptions.
+4. Agency Website
 
-**4. Add Projects**
+A creative agency website template featuring services, projects, team profiles, and contact information.
 
-Replace the sample project titles and descriptions with real projects. Update each project link.
+Live Preview:
+https://emelweb.github.io/emcon-digital-design/templates/agency/
 
-**5. Update Contact Information**
+Features
 
-Replace `YOUR_EMAIL@example.com` with the client's email address.
+- Responsive mobile and desktop layouts
+- Modern black-and-gold design
+- HTML, CSS, and JavaScript
+- Customizable text, colors, and content
+- GitHub Pages compatible static websites
 
-**6. Add Social Media Links**
+Customization
 
-Replace the `#` links with the client's actual Facebook, LinkedIn, and GitHub URLs.
+Each template contains placeholder content. Replace the sample text, images, contact details, and brand information before delivering a customized website to a client.
 
-**7. Replace Profile Photo**
+Contact links currently use email links ("mailto:"), not a hosted contact-form backend.
 
-Replace the sample image URL in the About Me section with the client's image URL or uploaded image path.
+About EMCON DIGITAL DESIGN
 
-**8. Change Brand Colors**
+We create customizable digital experiences and professional website designs for individuals, freelancers, and businesses.
 
-Open `css/style.css` and edit the color variables inside `:root`.
+Brand: EMCON DIGITAL DESIGN
+Website Collection: https://emelweb.github.io/emcon-digital-design/
 
-### Publishing with GitHub Pages
-
-1. Open repository Settings.
-2. Select Pages.
-3. Under Build and deployment, choose Deploy from a branch.
-4. Select `main` and `/ (root)`.
-5. Save.
-6. Wait for GitHub Pages deployment.
-
-Your website will be available at:
-
-`https://USERNAME.github.io/REPOSITORY-NAME/`
-
-### Important Notes
-
-- Replace all sample information before delivering a website to a client.
-- Use only images and content the client has permission to use.
-- Test all links and sections before publishing.
-- GitHub Pages supports static websites. A working contact form requires an external form service or backend.
-- Keep private client information and credentials out of public repositories.
-
-### Created by EMCON DIGITAL DESIGN
-
-Professional Website Creation  
-Customizable Digital Templates  
-Mobile-First Website Design
+© EMCON DIGITAL DESIGN. All rights reserved.
