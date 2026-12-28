@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A premium, responsive landing page template by EMCON DIGITAL DESIGN.">
+<title>[BRAND NAME] | Landing Page</title>
+
+<style>
+:root {
+  --bg: #050505;
+  --surface: #111111;
+  --gold: #d4af37;
+  --light: #f2d675;
+  --white: #f5f5f5;
+  --muted: #aaaaaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #080808;
+  border-bottom: 1px solid #292929;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+nav a {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 7px 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 650px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at top, #30240b 0%, #111 35%, #050505 75%);
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 70px);
+  line-height: 1.12;
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: 0 auto 30px;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--gold);
+  color: #080808;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--light);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  margin-left: 10px;
+}
+
+section {
+  padding: 85px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.section-title h2 span {
+  color: var(--gold);
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.feature-card {
+  background: var(--surface);
+  border: 1px solid #292929;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: .3s;
+}
+
+.feature-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.about {
+  background: #0c0c0c;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 750px;
+  margin: auto;
+}
+
+.about-content p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+.offer {
+  text-align: center;
+  background: linear-gradient(135deg, #171204, #080808);
+  border-top: 1px solid #30250d;
+  border-bottom: 1px solid #30250d;
+}
+
+.offer h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.offer h2 span {
+  color: var(--gold);
+}
+
+.offer p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+.testimonial {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid #292929;
+  border-radius: 10px;
+}
+
+.testimonial p {
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.testimonial h4 {
+  color: var(--gold);
+}
+
+.contact {
+  text-align: center;
+  background: #0c0c0c;
+}
+
+.contact p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 8%;
+  border-top: 1px solid #292929;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 768px) {
+  header {
+    padding: 16px 5%;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    background: #080808;
+    padding: 20px;
+    flex-direction: column;
+    border-bottom: 1px solid #292929;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 560px;
+    padding: 80px 6%;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  .btn {
+    margin: 5px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">[BRAND NAME]</div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">Welcome to [BRAND NAME]</div>
+
+    <h1>Discover a Better Way to <span>[YOUR MAIN BENEFIT]</span></h1>
+
+    <p>
+      Introduce your product or service with a clear message.
+      Explain how it helps your customers and why they should choose your brand.
+    </p>
+
+    <a href="#contact" class="btn">Get Started</a>
+    <a href="#features" class="btn btn-outline">Learn More</a>
+  </div>
+</section>
+
+<section id="features">
+  <div class="section-title">
+    <h2>Why Choose <span>Us?</span></h2>
+    <p>Show customers what makes your brand special.</p>
+  </div>
+
+  <div class="features">
+    <div class="feature-card">
+      <div class="feature-icon">✦</div>
+      <h3>[FEATURE ONE]</h3>
+      <p>Describe the first important benefit of your product or service.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon">◆</div>
+      <h3>[FEATURE TWO]</h3>
+      <p>Explain another reason customers should choose your business.</p>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-icon">★</div>
+      <h3>[FEATURE THREE]</h3>
+      <p>Highlight a useful feature or advantage of your offer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-content">
+    <div class="tag">About Our Brand</div>
+    <div class="section-title">
+      <h2>Built Around <span>Your Needs</span></h2>
+    </div>
+
+    <p>
+      Write a short introduction about your business, your mission,
+      and the value you provide to your customers.
+      Make your message clear, honest, and easy to understand.
+    </p>
+
+    <a href="#contact" class="btn">Connect With Us</a>
+  </div>
+</section>
+
+<section class="offer">
+  <div class="tag">Your Next Step</div>
+  <h2>Ready to <span>Get Started?</span></h2>
+  <p>Tell visitors what action they should take next.</p>
+  <a href="#contact" class="btn">Contact Us Today</a>
+</section>
+
+<section>
+  <div class="section-title">
+    <h2>What People <span>Say</span></h2>
+    <p>Replace this sample with a real customer review.</p>
+  </div>
+
+  <div class="testimonial">
+    <p>"[Add an authentic customer testimonial here.]"</p>
+    <h4>[CUSTOMER NAME]</h4>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">Let's Talk</div>
+  <div class="section-title">
+    <h2>Get in <span>Touch</span></h2>
+  </div>
+
+  <p>Have a question? Contact our team today.</p>
+
+  <a href="mailto:[BUSINESS EMAIL]" class="btn">Email Us</a>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> [BRAND NAME]. All Rights Reserved.</p>
+  <p>Designed by <span>EMCON DIGITAL DESIGN</span></p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navigation = document.getElementById("navigation");
+
+menuBtn.addEventListener("click", function() {
+  const isOpen = navigation.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+});
+
+document.querySelectorAll("#navigation a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navigation.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Open navigation");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
