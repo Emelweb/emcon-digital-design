@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A premium responsive creative agency website template by EMCON DIGITAL DESIGN.">
+<title>[AGENCY NAME] | Creative Agency</title>
+
+<style>
+:root {
+  --bg: #050505;
+  --surface: #111111;
+  --gold: #d4af37;
+  --light: #f2d675;
+  --white: #f5f5f5;
+  --muted: #aaaaaa;
+  --border: #292929;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 8%;
+  background: #080808;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+}
+
+nav a {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 7px 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 650px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 80% 20%, #382a0c 0%, #15100a 25%, #050505 70%);
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.tag {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 72px);
+  line-height: 1.12;
+  margin: 25px 0;
+}
+
+.hero h1 span,
+.section-title span {
+  color: var(--gold);
+}
+
+.hero p {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 27px;
+  background: var(--gold);
+  color: #080808;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--light);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  margin-left: 10px;
+}
+
+section {
+  padding: 85px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.about {
+  background: #0c0c0c;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-content p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+.services-grid,
+.projects-grid,
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 28px;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.icon {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.project-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 17px;
+  background: #222;
+}
+
+.project-card {
+  overflow: hidden;
+}
+
+.team-card {
+  text-align: center;
+}
+
+.team-image {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  margin-bottom: 15px;
+}
+
+.testimonials {
+  background: #0c0c0c;
+}
+
+.review {
+  max-width: 720px;
+  margin: auto;
+  padding: 35px;
+  text-align: center;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 10px;
+}
+
+.review p {
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 18px;
+}
+
+.review h4 {
+  color: var(--gold);
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+footer {
+  padding: 25px 8%;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 850px) {
+  .services-grid,
+  .projects-grid,
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 768px) {
+  header {
+    padding: 16px 5%;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: #080808;
+    padding: 20px;
+    flex-direction: column;
+    border-bottom: 1px solid var(--border);
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 550px;
+    padding: 75px 6%;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  .services-grid,
+  .projects-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    margin: 5px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">[AGENCY NAME]</div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">Creative Ideas. Powerful Results.</div>
+
+    <h1>We Build Brands That <span>Stand Out.</span></h1>
+
+    <p>
+      We help businesses grow through creative design,
+      digital solutions, and strategic thinking.
+      Discover what your brand can achieve with our team.
+    </p>
+
+    <a href="#contact" class="btn">Work With Us</a>
+    <a href="#services" class="btn btn-outline">Explore Services</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-content">
+    <div class="tag">Who We Are</div>
+    <div class="section-title">
+      <h2>About <span>Our Agency</span></h2>
+    </div>
+
+    <p>
+      [AGENCY NAME] is a creative agency focused on helping
+      businesses communicate their value and build a stronger
+      online presence. Replace this text with your real agency
+      story, experience, and mission.
+    </p>
+
+    <a href="#contact" class="btn">Let's Connect</a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-title">
+    <div class="tag">What We Do</div>
+    <h2>Our <span>Services</span></h2>
+    <p>Present the services your agency actually offers.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="card">
+      <div class="icon">✦</div>
+      <h3>Graphic Design</h3>
+      <p>Create professional visual materials that communicate your brand identity.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">⌘</div>
+      <h3>Website Creation</h3>
+      <p>Build responsive websites that present your business professionally.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">◎</div>
+      <h3>Digital Marketing</h3>
+      <p>Showcase your marketing services and campaign solutions.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">◇</div>
+      <h3>Brand Identity</h3>
+      <p>Help brands develop a consistent and recognizable visual identity.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">▣</div>
+      <h3>Content Creation</h3>
+      <p>Develop engaging content for your brand's digital platforms.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">★</div>
+      <h3>Custom Solutions</h3>
+      <p>Describe additional services that fit your agency's expertise.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-title">
+    <div class="tag">Our Work</div>
+    <h2>Featured <span>Projects</span></h2>
+    <p>Replace these examples with real, authorized project images.</p>
+  </div>
+
+  <div class="projects-grid">
+    <div class="card project-card">
+      <img class="project-image" src="https://placehold.co/600x400/171717/d4af37?text=Project+One" alt="Project one placeholder">
+      <h3>[PROJECT ONE]</h3>
+      <p>Write a short and accurate description of this project.</p>
+    </div>
+
+    <div class="card project-card">
+      <img class="project-image" src="https://placehold.co/600x400/171717/d4af37?text=Project+Two" alt="Project two placeholder">
+      <h3>[PROJECT TWO]</h3>
+      <p>Write a short and accurate description of this project.</p>
+    </div>
+
+    <div class="card project-card">
+      <img class="project-image" src="https://placehold.co/600x400/171717/d4af37?text=Project+Three" alt="Project three placeholder">
+      <h3>[PROJECT THREE]</h3>
+      <p>Write a short and accurate description of this project.</p>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="section-title">
+    <div class="tag">Meet Our People</div>
+    <h2>Our <span>Team</span></h2>
+    <p>Replace these sample profiles with real team members.</p>
+  </div>
+
+  <div class="team-grid">
+    <div class="card team-card">
+      <img class="team-image" src="https://placehold.co/200x200/171717/d4af37?text=Photo" alt="Team member one placeholder">
+      <h3>[TEAM MEMBER ONE]</h3>
+      <p>[POSITION / ROLE]</p>
+    </div>
+
+    <div class="card team-card">
+      <img class="team-image" src="https://placehold.co/200x200/171717/d4af37?text=Photo" alt="Team member two placeholder">
+      <h3>[TEAM MEMBER TWO]</h3>
+      <p>[POSITION / ROLE]</p>
+    </div>
+
+    <div class="card team-card">
+      <img class="team-image" src="https://placehold.co/200x200/171717/d4af37?text=Photo" alt="Team member three placeholder">
+      <h3>[TEAM MEMBER THREE]</h3>
+      <p>[POSITION / ROLE]</p>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="section-title">
+    <div class="tag">Client Feedback</div>
+    <h2>What Clients <span>Say</span></h2>
+  </div>
+
+  <div class="review">
+    <p>"[Replace this sample with an authentic testimonial from a real client, used with permission.]"</p>
+    <h4>[CLIENT NAME]</h4>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">Start a Conversation</div>
+  <div class="section-title">
+    <h2>Let's Create Something <span>Great.</span></h2>
+  </div>
+
+  <p>Tell us about your project and how we can help.</p>
+
+  <a href="mailto:[AGENCY EMAIL]" class="btn">Contact Our Agency</a>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> [AGENCY NAME]. All Rights Reserved.</p>
+  <p>Designed by <span>EMCON DIGITAL DESIGN</span></p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navigation = document.getElementById("navigation");
+
+menuBtn.addEventListener("click", function() {
+  const isOpen = navigation.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation" : "Open navigation"
+  );
+});
+
+document.querySelectorAll("#navigation a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navigation.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Open navigation");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
