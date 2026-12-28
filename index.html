@@ -1,24 +1,31 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Professional and customizable personal portfolio website template by EMCON DIGITAL DESIGN.">
+  <meta name="description" content="Professional personal portfolio website.">
   <meta name="theme-color" content="#050505">
-  <title>Personal Portfolio | EMCON DIGITAL DESIGN</title>
+  <title>My Portfolio | EMCON DIGITAL DESIGN</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="site-header">
-  <a href="#home" class="brand">EMCON DIGITAL DESIGN</a>
+<!-- =====================================
+     CLIENT CUSTOMIZATION GUIDE
+     Replace all CLIENT placeholders below.
+====================================== -->
 
-  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+<header class="site-header">
+  <a href="#home" class="brand">MY PORTFOLIO</a>
+
+  <button class="menu-toggle"
+    aria-label="Toggle navigation"
+    aria-expanded="false"
+    aria-controls="main-navigation">
     ☰
   </button>
 
-  <nav class="main-nav" aria-label="Main navigation">
+  <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
     <ul>
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
@@ -30,109 +37,144 @@
 </header>
 
 <main>
+
+  <!-- HERO SECTION -->
   <section class="hero" id="home">
     <div class="hero-content">
-      <span class="eyebrow">Welcome to my portfolio</span>
-      <h1>Hi, I'm <span>[CLIENT NAME]</span></h1>
+      <span class="eyebrow">WELCOME TO MY PORTFOLIO</span>
+
+      <h1>Hello, I'm <span>[CLIENT NAME]</span></h1>
+
       <p class="hero-intro">
-        [Your professional title goes here.]
-        I help bring ideas to life through creativity, skills and dedication.
+        [YOUR PROFESSIONAL TITLE]
+        <br>
+        I turn ideas into meaningful results through creativity,
+        dedication, and professional skills.
       </p>
+
       <div class="cta-buttons">
-        <a href="#projects" class="btn primary">View My Work</a>
-        <a href="#contact" class="btn outline">Contact Me</a>
+        <a href="#projects" class="btn primary">Explore My Work</a>
+        <a href="#contact" class="btn outline">Get In Touch</a>
       </div>
     </div>
   </section>
 
+  <!-- ABOUT SECTION -->
   <section class="section" id="about">
     <h2 class="section-heading">About Me</h2>
+
     <div class="about-grid">
       <div>
         <img
           src="https://placehold.co/500x500/171717/d4af37?text=Your+Photo"
-          alt="Profile photo placeholder"
+          alt="Profile photo of [CLIENT NAME]"
           class="profile-photo"
           loading="lazy">
       </div>
+
       <div class="about-text">
         <h3>[CLIENT NAME]</h3>
+
         <p>
-          [Write a short introduction about yourself, your experience,
-          background and professional goals.]
+          [WRITE YOUR PROFESSIONAL BIO HERE. Include your background,
+          experience, interests, achievements, and career goals.]
         </p>
+
         <div class="social-links">
-          <a href="#" target="_blank" rel="noopener">Facebook</a>
-          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="#" target="_blank" rel="noopener">GitHub</a>
+          <a href="[FACEBOOK URL]" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="[LINKEDIN URL]" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="[GITHUB URL]" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- SKILLS SECTION -->
   <section class="section" id="skills">
-    <h2 class="section-heading">My Skills</h2>
+    <h2 class="section-heading">My Expertise</h2>
+
     <div class="skill-grid">
+
       <article class="skill-card">
-        <h3>Skill One</h3>
+        <h3>[SKILL ONE]</h3>
         <p>[Describe your first professional skill.]</p>
       </article>
+
       <article class="skill-card">
-        <h3>Skill Two</h3>
+        <h3>[SKILL TWO]</h3>
         <p>[Describe your second professional skill.]</p>
       </article>
+
       <article class="skill-card">
-        <h3>Skill Three</h3>
+        <h3>[SKILL THREE]</h3>
         <p>[Describe your third professional skill.]</p>
       </article>
+
       <article class="skill-card">
-        <h3>Skill Four</h3>
+        <h3>[SKILL FOUR]</h3>
         <p>[Describe your fourth professional skill.]</p>
       </article>
+
     </div>
   </section>
 
+  <!-- PROJECTS SECTION -->
   <section class="section" id="projects">
     <h2 class="section-heading">Featured Projects</h2>
+
     <div class="project-grid">
+
       <article class="project-card">
-        <h3>Project One</h3>
-        <p>[Add a project description and the work you completed.]</p>
-        <a href="#" class="btn outline">View Project</a>
+        <h3>[PROJECT ONE]</h3>
+        <p>[Describe your first project and your contribution.]</p>
+        <a href="[PROJECT ONE URL]" class="btn outline">View Project</a>
       </article>
+
       <article class="project-card">
-        <h3>Project Two</h3>
-        <p>[Add another project description and its results.]</p>
-        <a href="#" class="btn outline">View Project</a>
+        <h3>[PROJECT TWO]</h3>
+        <p>[Describe your second project and your contribution.]</p>
+        <a href="[PROJECT TWO URL]" class="btn outline">View Project</a>
       </article>
+
       <article class="project-card">
-        <h3>Project Three</h3>
-        <p>[Add another project description and its results.]</p>
-        <a href="#" class="btn outline">View Project</a>
+        <h3>[PROJECT THREE]</h3>
+        <p>[Describe your third project and your contribution.]</p>
+        <a href="[PROJECT THREE URL]" class="btn outline">View Project</a>
       </article>
+
     </div>
   </section>
 
+  <!-- CONTACT SECTION -->
   <section class="section" id="contact">
     <h2 class="section-heading">Let's Work Together</h2>
+
     <div class="contact-box">
       <p>
-        Interested in working with me? Get in touch using the contact details below.
+        Have a project or opportunity in mind?
+        I'd love to hear from you.
       </p>
+
       <div class="contact-details">
-        <p>Email: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
-        <p>Location: [Your City, Country]</p>
+        <p>
+          Email:
+          <a href="mailto:[CLIENT EMAIL]">[CLIENT EMAIL]</a>
+        </p>
+
+        <p>Location: [CITY, COUNTRY]</p>
       </div>
-      <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">
+
+      <a class="btn primary" href="mailto:[CLIENT EMAIL]">
         Send Me an Email
       </a>
     </div>
   </section>
+
 </main>
 
 <footer class="site-footer">
   <p>© <span id="year"></span> [CLIENT NAME]. All rights reserved.</p>
-  <p>Website template by EMCON DIGITAL DESIGN.</p>
+  <p>Website designed with care by EMCON DIGITAL DESIGN.</p>
 </footer>
 
 <script>
@@ -151,7 +193,8 @@
     });
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
 </script>
 
 </body>
