@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A modern, responsive personal portfolio website template for freelancers and professionals.">
+<meta name="theme-color" content="#050505">
+<title>Your Name | Personal Portfolio</title>
+
+<style>
+:root {
+  --bg: #050505;
+  --surface: #111111;
+  --gold: #d4af37;
+  --light: #f2d675;
+  --white: #f5f5f5;
+  --muted: #aaaaaa;
+  --border: #292929;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #080808;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: var(--gold);
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 19px;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 7px 12px;
+  font-size: 20px;
+}
+
+.hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  padding: 90px 8%;
+  background: radial-gradient(circle at top right, #382b0d, #100d07 40%, #050505 75%);
+}
+
+.hero-content {
+  max-width: 780px;
+}
+
+.tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h1 span,
+.section-title span {
+  color: var(--gold);
+}
+
+.hero p {
+  color: var(--muted);
+  font-size: 17px;
+  max-width: 620px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: var(--gold);
+  color: #080808;
+  font-weight: bold;
+  border-radius: 4px;
+  margin: 5px 8px 5px 0;
+}
+
+.btn:hover {
+  background: var(--light);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+section {
+  padding: 85px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.profile-box {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #211a09, #111);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  color: var(--gold);
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  padding: 25px;
+}
+
+.skills-grid,
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill,
+.project {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 25px;
+  transition: .3s;
+}
+
+.skill:hover,
+.project:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.skill h3,
+.project h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.skill p,
+.project p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact {
+  text-align: center;
+  background: linear-gradient(135deg, #191304, #080808);
+}
+
+.contact p {
+  color: var(--muted);
+  margin: 15px auto 25px;
+}
+
+footer {
+  padding: 25px 8%;
+  text-align: center;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 768px) {
+  header {
+    padding: 16px 5%;
+  }
+
+  .menu-btn {
+    display: block;
+    cursor: pointer;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: #080808;
+    flex-direction: column;
+    border-bottom: 1px solid var(--border);
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .about-grid,
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 65px 6%;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 75px 6%;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">YOUR PORTFOLIO</div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">Welcome to My Portfolio</div>
+    <h1>Hello, I'm <span>Your Name.</span></h1>
+    <p>
+      I'm a freelancer and creative professional passionate about
+      delivering quality work and creating meaningful digital experiences.
+    </p>
+    <a href="#projects" class="btn">Explore My Work</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <div class="tag">Get to Know Me</div>
+    <h2>About <span>Me</span></h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <h3>My Story</h3>
+      <p>
+        Write a short introduction about yourself, your background,
+        experience, interests, and professional goals.
+      </p>
+      <p>
+        Explain what you do, who you help, and what makes your work
+        valuable to clients or employers.
+      </p>
+      <a href="#contact" class="btn">Work With Me</a>
+    </div>
+
+    <div class="profile-box">
+      YOUR<br>PROFILE PHOTO
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-title">
+    <div class="tag">What I Can Do</div>
+    <h2>My <span>Skills</span></h2>
+    <p>Replace these examples with your own professional skills.</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill">
+      <h3>Skill One</h3>
+      <p>Describe your first skill and how you use it professionally.</p>
+    </div>
+
+    <div class="skill">
+      <h3>Skill Two</h3>
+      <p>Describe another strength, service, or area of expertise.</p>
+    </div>
+
+    <div class="skill">
+      <h3>Skill Three</h3>
+      <p>Add another skill that demonstrates your capabilities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-title">
+    <div class="tag">Selected Work</div>
+    <h2>My <span>Projects</span></h2>
+    <p>Showcase your best projects, designs, or completed work.</p>
+  </div>
+
+  <div class="projects-grid">
+    <div class="project">
+      <h3>Project One</h3>
+      <p>Add a short description of your first project and its purpose.</p>
+    </div>
+
+    <div class="project">
+      <h3>Project Two</h3>
+      <p>Explain what you created and the skills you used.</p>
+    </div>
+
+    <div class="project">
+      <h3>Project Three</h3>
+      <p>Show another sample of your work or a client project.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">Let's Connect</div>
+  <div class="section-title">
+    <h2>Have a <span>Project in Mind?</span></h2>
+  </div>
+  <p>Replace the email address below with your own contact email.</p>
+  <a href="mailto:your@email.com?subject=Portfolio%20Inquiry" class="btn">
+    Send Me an Email
+  </a>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Your Name. All Rights Reserved.</p>
+  <p>Personal Portfolio Website Template</p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navigation = document.getElementById("navigation");
+
+menuBtn.addEventListener("click", function() {
+  const isOpen = navigation.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+});
+
+document.querySelectorAll("#navigation a").forEach(function(link) {
+  link.addEventListener("click", function() {
+    navigation.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Open navigation");
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
