@@ -5,120 +5,428 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="EMCON DIGITAL DESIGN offers professional website creation services, responsive website templates, and digital design solutions.">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#090B0E">
 <title>EMCON DIGITAL DESIGN | Website Design Services</title>
+
 <style>
 :root {
-  --bg:#050505; --surface:#111111; --gold:#d4af37;
-  --light:#f2d675; --white:#f5f5f5; --muted:#aaaaaa;
-  --border:#292929;
+  --bg:#090B0E;
+  --surface:#252A30;
+  --steel:#89939E;
+  --platinum:#D5D9DE;
+  --white:#FFFFFF;
+  --muted:#B8BEC7;
+  --border:#414851;
+  --blue-charcoal:#111820;
 }
-* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
-body { background:var(--bg); color:var(--white); font-family:Arial,sans-serif; line-height:1.6; }
-a { text-decoration:none; color:inherit; }
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body {
+  background:var(--bg);
+  color:var(--white);
+  font-family:Arial,sans-serif;
+  line-height:1.6;
+}
+
+a {
+  text-decoration:none;
+  color:inherit;
+}
+
 header {
-  display:flex; justify-content:space-between; align-items:center;
-  padding:20px 8%; background:#080808; border-bottom:1px solid var(--border);
-  position:sticky; top:0; z-index:100;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:#090B0E;
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:100;
 }
-.logo { color:var(--gold); font-size:20px; font-weight:bold; letter-spacing:2px; }
-nav { display:flex; align-items:center; gap:24px; }
-nav a { color:var(--muted); font-size:14px; }
-nav a:hover { color:var(--gold); }
+
+.logo {
+  color:var(--platinum);
+  font-size:20px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+nav {
+  display:flex;
+  align-items:center;
+  gap:24px;
+}
+
+nav a {
+  color:var(--muted);
+  font-size:14px;
+  transition:.3s;
+}
+
+nav a:hover {
+  color:var(--white);
+}
+
 .menu-btn {
-  display:none; background:transparent; color:var(--gold);
-  border:1px solid var(--gold); padding:7px 12px; font-size:20px; cursor:pointer;
+  display:none;
+  background:transparent;
+  color:var(--platinum);
+  border:1px solid var(--steel);
+  padding:7px 12px;
+  font-size:20px;
+  cursor:pointer;
 }
+
 .hero {
-  min-height:590px; display:flex; justify-content:center; align-items:center;
-  text-align:center; padding:90px 8%;
-  background:radial-gradient(circle at top,#382b0d,#100d07 40%,#050505 75%);
+  min-height:590px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:90px 8%;
+  background:
+    radial-gradient(circle at top,#303943,#111820 42%,#090B0E 78%);
 }
-.hero-content { max-width:850px; }
-.tag { color:var(--gold); font-size:12px; font-weight:bold; letter-spacing:4px; text-transform:uppercase; }
-.hero h1 { font-size:clamp(40px,7vw,72px); line-height:1.12; margin:25px 0; }
-.hero h1 span,.section-title span { color:var(--gold); }
-.hero p { color:var(--muted); font-size:17px; max-width:680px; margin:0 auto 30px; }
+
+.hero-content {
+  max-width:850px;
+}
+
+.tag {
+  color:var(--steel);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:4px;
+  text-transform:uppercase;
+}
+
+.hero h1 {
+  font-size:clamp(40px,7vw,72px);
+  line-height:1.12;
+  margin:25px 0;
+}
+
+.hero h1 span,
+.section-title span {
+  color:var(--platinum);
+}
+
+.hero p {
+  color:var(--muted);
+  font-size:17px;
+  max-width:680px;
+  margin:0 auto 30px;
+}
+
 .btn {
-  display:inline-block; padding:13px 26px; background:var(--gold);
-  color:#080808; font-weight:bold; border-radius:4px; transition:.3s;
+  display:inline-block;
+  padding:13px 26px;
+  background:var(--platinum);
+  color:#090B0E;
+  font-weight:bold;
+  border-radius:4px;
+  transition:.3s;
 }
-.btn:hover { background:var(--light); transform:translateY(-3px); }
-.btn-outline { background:transparent; border:1px solid var(--gold); color:var(--gold); margin-left:10px; }
-section { padding:85px 8%; }
-.section-title { text-align:center; margin-bottom:45px; }
-.section-title h2 { font-size:35px; margin-bottom:10px; }
-.section-title p { color:var(--muted); }
-.templates-grid,.pricing-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:25px; }
-.template-card,.price-card {
-  background:var(--surface); border:1px solid var(--border);
-  border-radius:10px; overflow:hidden; transition:.3s;
+
+.btn:hover {
+  background:var(--white);
+  transform:translateY(-3px);
 }
-.template-card:hover,.price-card:hover { border-color:var(--gold); transform:translateY(-5px); }
+
+.btn-outline {
+  background:transparent;
+  border:1px solid var(--steel);
+  color:var(--platinum);
+  margin-left:10px;
+}
+
+section {
+  padding:85px 8%;
+}
+
+.section-title {
+  text-align:center;
+  margin-bottom:45px;
+}
+
+.section-title h2 {
+  font-size:35px;
+  margin-bottom:10px;
+}
+
+.section-title p {
+  color:var(--muted);
+}
+
+.templates-grid,
+.pricing-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+
+.template-card,
+.price-card {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:10px;
+  overflow:hidden;
+  transition:.3s;
+}
+
+.template-card:hover,
+.price-card:hover {
+  border-color:var(--steel);
+  transform:translateY(-5px);
+}
+
 .template-preview {
-  height:190px; display:flex; justify-content:center; align-items:center;
-  background:linear-gradient(135deg,#1e1809,#080808);
+  height:190px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#303943,#111820);
   border-bottom:1px solid var(--border);
 }
-.preview-label { color:var(--gold); font-size:23px; font-weight:bold; letter-spacing:2px; text-align:center; }
-.template-info { padding:25px; }
-.template-info h3 { color:var(--gold); font-size:21px; margin-bottom:10px; }
-.template-info p { color:var(--muted); font-size:14px; margin-bottom:20px; }
-.template-info .btn { font-size:13px; }
-.pricing { background:#0c0c0c; }
-.pricing-grid { grid-template-columns:repeat(3,1fr); align-items:stretch; }
-.price-card { padding:28px 22px; }
-.price-card h3 { color:var(--gold); font-size:19px; min-height:55px; }
-.price { color:var(--gold); font-size:36px; font-weight:bold; margin:12px 0; }
-.price-card p { color:var(--muted); font-size:14px; margin-bottom:18px; }
-.price-card ul { list-style:none; margin:0 0 25px; }
-.price-card li { color:var(--white); font-size:14px; padding:7px 0; border-bottom:1px solid var(--border); }
-.price-card li::before { content:"✓ "; color:var(--gold); font-weight:bold; }
-.package-note { text-align:center; color:var(--muted); font-size:13px; margin-top:28px; }
-.terms { background:#080808; }
-.terms-content { max-width:850px; margin:auto; }
-.terms-content h3 { color:var(--gold); margin:20px 0 6px; }
-.terms-content p { color:var(--muted); font-size:14px; }
-.about { background:#0c0c0c; text-align:center; }
-.about-content { max-width:780px; margin:auto; }
-.about-content p { color:var(--muted); margin-bottom:20px; }
-.features-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-.feature {
-  padding:25px; background:var(--surface); border:1px solid var(--border);
-  border-radius:8px; text-align:center;
+
+.preview-label {
+  color:var(--platinum);
+  font-size:23px;
+  font-weight:bold;
+  letter-spacing:2px;
+  text-align:center;
 }
-.feature h3 { color:var(--gold); margin-bottom:10px; }
-.feature p { color:var(--muted); font-size:14px; }
-.contact { text-align:center; background:linear-gradient(135deg,#191304,#080808); }
-.contact p { color:var(--muted); margin:15px auto 25px; }
-footer { padding:28px 8%; text-align:center; border-top:1px solid var(--border); color:var(--muted); font-size:13px; }
-footer span { color:var(--gold); }
+
+.template-info {
+  padding:25px;
+}
+
+.template-info h3 {
+  color:var(--platinum);
+  font-size:21px;
+  margin-bottom:10px;
+}
+
+.template-info p {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+.template-info .btn {
+  font-size:13px;
+}
+
+.pricing {
+  background:#111820;
+}
+
+.pricing-grid {
+  grid-template-columns:repeat(3,1fr);
+  align-items:stretch;
+}
+
+.price-card {
+  padding:28px 22px;
+}
+
+.price-card h3 {
+  color:var(--platinum);
+  font-size:19px;
+  min-height:55px;
+}
+
+.price {
+  color:var(--white);
+  font-size:36px;
+  font-weight:bold;
+  margin:12px 0;
+}
+
+.price-card p {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:18px;
+}
+
+.price-card ul {
+  list-style:none;
+  margin:0 0 25px;
+}
+
+.price-card li {
+  color:var(--white);
+  font-size:14px;
+  padding:7px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.price-card li::before {
+  content:"✓ ";
+  color:var(--steel);
+  font-weight:bold;
+}
+
+.package-note {
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  margin-top:28px;
+}
+
+.terms {
+  background:#090B0E;
+}
+
+.terms-content {
+  max-width:850px;
+  margin:auto;
+}
+
+.terms-content h3 {
+  color:var(--platinum);
+  margin:20px 0 6px;
+}
+
+.terms-content p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.about {
+  background:#111820;
+  text-align:center;
+}
+
+.about-content {
+  max-width:780px;
+  margin:auto;
+}
+
+.about-content p {
+  color:var(--muted);
+  margin-bottom:20px;
+}
+
+.features-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.feature {
+  padding:25px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+  text-align:center;
+}
+
+.feature h3 {
+  color:var(--platinum);
+  margin-bottom:10px;
+}
+
+.feature p {
+  color:var(--muted);
+  font-size:14px;
+}
+
+.contact {
+  text-align:center;
+  background:linear-gradient(135deg,#252A30,#111820,#090B0E);
+}
+
+.contact p {
+  color:var(--muted);
+  margin:15px auto 25px;
+}
+
+footer {
+  padding:28px 8%;
+  text-align:center;
+  border-top:1px solid var(--border);
+  color:var(--muted);
+  font-size:13px;
+}
+
+footer span {
+  color:var(--platinum);
+}
 
 @media(max-width:768px) {
-  header { padding:16px 5%; }
-  .logo { font-size:15px; }
-  .menu-btn { display:block; }
+  header {
+    padding:16px 5%;
+  }
+
+  .logo {
+    font-size:15px;
+  }
+
+  .menu-btn {
+    display:block;
+  }
+
   nav {
-    display:none; position:absolute; top:65px; left:0; width:100%;
-    background:#080808; padding:20px; flex-direction:column;
+    display:none;
+    position:absolute;
+    top:65px;
+    left:0;
+    width:100%;
+    background:#090B0E;
+    padding:20px;
+    flex-direction:column;
     border-bottom:1px solid var(--border);
   }
-  nav.open { display:flex; }
-  .templates-grid,.features-grid,.pricing-grid { grid-template-columns:1fr; }
-  section { padding:65px 6%; }
-  .hero { min-height:520px; padding:75px 6%; }
-  .btn { margin:5px; }
+
+  nav.open {
+    display:flex;
+  }
+
+  .templates-grid,
+  .features-grid,
+  .pricing-grid {
+    grid-template-columns:1fr;
+  }
+
+  section {
+    padding:65px 6%;
+  }
+
+  .hero {
+    min-height:520px;
+    padding:75px 6%;
+  }
+
+  .btn {
+    margin:5px;
+  }
 }
+
 @media(prefers-reduced-motion:reduce) {
-  * { scroll-behavior:auto !important; transition:none !important; }
+  * {
+    scroll-behavior:auto !important;
+    transition:none !important;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <div class="logo">EMCON DIGITAL DESIGN</div>
-  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+  <button class="menu-btn" id="menuBtn"
+  aria-label="Open navigation" aria-expanded="false">☰</button>
+
   <nav id="navigation">
     <a href="#home">Home</a>
     <a href="#services">Services & Pricing</a>
@@ -131,8 +439,14 @@ footer span { color:var(--gold); }
 <section class="hero" id="home">
   <div class="hero-content">
     <div class="tag">Creative Digital Solutions</div>
+
     <h1>Build Your Online Presence With <span>Confidence.</span></h1>
-    <p>Professional, modern, and customizable website designs for freelancers, professionals, creators, and businesses.</p>
+
+    <p>
+      Professional, modern, and customizable website designs
+      for freelancers, professionals, creators, and businesses.
+    </p>
+
     <a href="#services" class="btn">Explore Our Services</a>
     <a href="#templates" class="btn btn-outline">View Templates</a>
   </div>
@@ -151,6 +465,7 @@ footer span { color:var(--gold); }
       <h3>PERSONAL PORTFOLIO WEBSITE</h3>
       <div class="price">₱800</div>
       <p>A professional online portfolio for individuals and freelancers.</p>
+
       <ul>
         <li>Personal introduction</li>
         <li>About Me section</li>
@@ -161,6 +476,7 @@ footer span { color:var(--gold); }
         <li>One minor revision</li>
         <li>5–7 days estimated delivery</li>
       </ul>
+
       <a class="btn" target="_blank" rel="noopener"
       href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Order Now</a>
     </div>
@@ -169,6 +485,7 @@ footer span { color:var(--gold); }
       <h3>BUSINESS WEBSITE</h3>
       <div class="price">₱1,500</div>
       <p>A professional online presence for small businesses and service providers.</p>
+
       <ul>
         <li>Homepage</li>
         <li>About the business</li>
@@ -180,6 +497,7 @@ footer span { color:var(--gold); }
         <li>One minor revision</li>
         <li>5–7 days estimated delivery</li>
       </ul>
+
       <a class="btn" target="_blank" rel="noopener"
       href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Order Now</a>
     </div>
@@ -188,6 +506,7 @@ footer span { color:var(--gold); }
       <h3>LANDING PAGE</h3>
       <div class="price">₱1,000</div>
       <p>A promotional page for products, services, and campaigns.</p>
+
       <ul>
         <li>Promotional headline</li>
         <li>Product or service introduction</li>
@@ -199,6 +518,7 @@ footer span { color:var(--gold); }
         <li>One minor revision</li>
         <li>5–7 days estimated delivery</li>
       </ul>
+
       <a class="btn" target="_blank" rel="noopener"
       href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Order Now</a>
     </div>
@@ -220,8 +540,12 @@ footer span { color:var(--gold); }
   </div>
 
   <div class="templates-grid">
+
     <div class="template-card">
-      <div class="template-preview"><div class="preview-label">PERSONAL<br>PORTFOLIO</div></div>
+      <div class="template-preview">
+        <div class="preview-label">PERSONAL<br>PORTFOLIO</div>
+      </div>
+
       <div class="template-info">
         <h3>Personal Portfolio Website</h3>
         <p>A professional portfolio for freelancers, job seekers, designers, and individuals who want to showcase their skills.</p>
@@ -230,7 +554,10 @@ footer span { color:var(--gold); }
     </div>
 
     <div class="template-card">
-      <div class="template-preview"><div class="preview-label">BUSINESS<br>WEBSITE</div></div>
+      <div class="template-preview">
+        <div class="preview-label">BUSINESS<br>WEBSITE</div>
+      </div>
+
       <div class="template-info">
         <h3>Business Website</h3>
         <p>A clean and professional website for small businesses, service providers, and entrepreneurs.</p>
@@ -239,7 +566,10 @@ footer span { color:var(--gold); }
     </div>
 
     <div class="template-card">
-      <div class="template-preview"><div class="preview-label">LANDING<br>PAGE</div></div>
+      <div class="template-preview">
+        <div class="preview-label">LANDING<br>PAGE</div>
+      </div>
+
       <div class="template-info">
         <h3>Landing Page</h3>
         <p>A focused landing page for products, services, promotions, and marketing campaigns.</p>
@@ -248,18 +578,23 @@ footer span { color:var(--gold); }
     </div>
 
     <div class="template-card">
-      <div class="template-preview"><div class="preview-label">CREATIVE<br>AGENCY</div></div>
+      <div class="template-preview">
+        <div class="preview-label">CREATIVE<br>AGENCY</div>
+      </div>
+
       <div class="template-info">
         <h3>Agency Website</h3>
         <p>A complete creative agency layout featuring services, projects, team profiles, and contact details.</p>
         <a class="btn" href="https://emelweb.github.io/emcon-digital-design/templates/agency/" target="_blank" rel="noopener">View Live Demo</a>
       </div>
     </div>
+
   </div>
 </section>
 
 <section class="terms" id="terms">
   <div class="terms-content">
+
     <div class="section-title">
       <div class="tag">Before You Order</div>
       <h2>Customer <span>Terms</span></h2>
@@ -288,14 +623,25 @@ footer span { color:var(--gold); }
 
     <h3>8. Important Notice</h3>
     <p>EMCON DIGITAL DESIGN provides website design and development services. We do not guarantee sales, website traffic, search rankings, or business results.</p>
+
   </div>
 </section>
 
 <section class="about" id="about">
   <div class="about-content">
+
     <div class="tag">About Our Brand</div>
-    <div class="section-title"><h2>About <span>EMCON DIGITAL DESIGN</span></h2></div>
-    <p>EMCON DIGITAL DESIGN creates professional and customizable digital experiences. Our goal is to help individuals, freelancers, and businesses establish a stronger online presence through practical website designs.</p>
+
+    <div class="section-title">
+      <h2>About <span>EMCON DIGITAL DESIGN</span></h2>
+    </div>
+
+    <p>
+      EMCON DIGITAL DESIGN creates professional and customizable digital experiences.
+      Our goal is to help individuals, freelancers, and businesses establish a stronger
+      online presence through practical website designs.
+    </p>
+
   </div>
 </section>
 
@@ -304,29 +650,48 @@ footer span { color:var(--gold); }
     <div class="tag">Why Choose Us</div>
     <h2>Designed for <span>Modern Needs</span></h2>
   </div>
+
   <div class="features-grid">
+
     <div class="feature">
       <h3>Responsive Design</h3>
       <p>Layouts designed to adapt to mobile phones, tablets, and desktops.</p>
     </div>
+
     <div class="feature">
       <h3>Customizable</h3>
       <p>Update the text, images, colors, and content to match your brand.</p>
     </div>
+
     <div class="feature">
       <h3>Modern Layouts</h3>
       <p>Clean and organized website structures for different needs.</p>
     </div>
+
   </div>
 </section>
 
 <section class="contact" id="contact">
   <div class="tag">Let's Work Together</div>
-  <div class="section-title"><h2>Ready to Build Your <span>Website?</span></h2></div>
-  <p>Contact us to discuss your website requirements, customization needs, and project details.</p>
+
+  <div class="section-title">
+    <h2>Ready to Build Your <span>Website?</span></h2>
+  </div>
+
+  <p>
+    Contact us to discuss your website requirements,
+    customization needs, and project details.
+  </p>
+
   <a class="btn" target="_blank" rel="noopener"
   href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Submit an Inquiry</a>
-  <p style="margin-top:20px;">Email: <a href="mailto:barridoemil@gmail.com" style="color:#d4af37;">barridoemil@gmail.com</a></p>
+
+  <p style="margin-top:20px;">
+    Email:
+    <a href="mailto:barridoemil@gmail.com" style="color:#D5D9DE;">
+      barridoemil@gmail.com
+    </a>
+  </p>
 </section>
 
 <footer>
@@ -341,7 +706,10 @@ const navigation = document.getElementById("navigation");
 menuBtn.addEventListener("click", function() {
   const isOpen = navigation.classList.toggle("open");
   menuBtn.setAttribute("aria-expanded", isOpen);
-  menuBtn.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+  menuBtn.setAttribute(
+    "aria-label",
+    isOpen ? "Close navigation" : "Open navigation"
+  );
 });
 
 document.querySelectorAll("#navigation a").forEach(function(link) {
