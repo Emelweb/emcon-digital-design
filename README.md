@@ -11,7 +11,7 @@ Website Templates
 A professional portfolio template for freelancers, job seekers, designers, and professionals.
 
 Live Preview:
-https://emelweb.github.io/emcon-digital-design/
+https://emelweb.github.io/emcon-digital-design/templates/portfolio/
 
 2. Business Website
 
@@ -39,14 +39,14 @@ Features
 - Responsive mobile and desktop layouts
 - Modern black-and-gold design
 - HTML, CSS, and JavaScript
-- Customizable text, colors, and content
+- Customizable text, colors, images, and content
 - GitHub Pages compatible static websites
 
 Customization
 
-Each template contains placeholder content. Replace the sample text, images, contact details, and brand information before delivering a customized website to a client.
+Each template contains sample content and editable placeholders. Replace the sample text, images, contact details, and brand information before delivering a customized website to a client. Review every link and email address before publishing.
 
-Contact links currently use email links ("mailto:"), not a hosted contact-form backend.
+Contact links use email links ("mailto:"). They do not submit to a hosted contact-form backend.
 
 About EMCON DIGITAL DESIGN
 
