@@ -1,19 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="A premium, responsive landing page template by EMCON DIGITAL DESIGN.">
+<meta name="theme-color" content="#090B0E">
 <title>[BRAND NAME] | Landing Page</title>
 
 <style>
 :root {
-  --bg: #050505;
-  --surface: #111111;
-  --gold: #d4af37;
-  --light: #f2d675;
-  --white: #f5f5f5;
-  --muted: #aaaaaa;
+  --bg: #090B0E;
+  --surface: #252A30;
+  --steel: #89939E;
+  --platinum: #D5D9DE;
+  --white: #FFFFFF;
+  --muted: #AAB2BB;
+  --border: #414851;
 }
 
 * {
@@ -40,15 +43,15 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 8%;
-  background: #080808;
-  border-bottom: 1px solid #292929;
+  background: #090B0E;
+  border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
   z-index: 100;
 }
 
 .logo {
-  color: var(--gold);
+  color: var(--platinum);
   font-size: 22px;
   font-weight: bold;
   letter-spacing: 2px;
@@ -66,14 +69,14 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--gold);
+  color: var(--white);
 }
 
 .menu-btn {
   display: none;
   background: none;
-  color: var(--gold);
-  border: 1px solid var(--gold);
+  color: var(--platinum);
+  border: 1px solid var(--steel);
   padding: 7px 12px;
   font-size: 20px;
   cursor: pointer;
@@ -87,7 +90,7 @@ nav a:hover {
   text-align: center;
   justify-content: center;
   background:
-    radial-gradient(circle at top, #30240b 0%, #111 35%, #050505 75%);
+    radial-gradient(circle at top, #303943 0%, #111820 35%, #090B0E 75%);
 }
 
 .hero-content {
@@ -95,7 +98,7 @@ nav a:hover {
 }
 
 .tag {
-  color: var(--gold);
+  color: var(--steel);
   letter-spacing: 4px;
   font-size: 12px;
   font-weight: bold;
@@ -109,7 +112,7 @@ nav a:hover {
 }
 
 .hero h1 span {
-  color: var(--gold);
+  color: var(--platinum);
 }
 
 .hero p {
@@ -122,22 +125,22 @@ nav a:hover {
 .btn {
   display: inline-block;
   padding: 14px 28px;
-  background: var(--gold);
-  color: #080808;
+  background: var(--platinum);
+  color: #090B0E;
   border-radius: 4px;
   font-weight: bold;
   transition: .3s;
 }
 
 .btn:hover {
-  background: var(--light);
+  background: var(--white);
   transform: translateY(-3px);
 }
 
 .btn-outline {
   background: transparent;
-  border: 1px solid var(--gold);
-  color: var(--gold);
+  border: 1px solid var(--steel);
+  color: var(--platinum);
   margin-left: 10px;
 }
 
@@ -156,7 +159,7 @@ section {
 }
 
 .section-title h2 span {
-  color: var(--gold);
+  color: var(--platinum);
 }
 
 .section-title p {
@@ -171,7 +174,7 @@ section {
 
 .feature-card {
   background: var(--surface);
-  border: 1px solid #292929;
+  border: 1px solid var(--border);
   padding: 30px;
   border-radius: 10px;
   text-align: center;
@@ -179,17 +182,18 @@ section {
 }
 
 .feature-card:hover {
-  border-color: var(--gold);
+  border-color: var(--steel);
   transform: translateY(-5px);
 }
 
 .feature-icon {
   font-size: 35px;
   margin-bottom: 15px;
+  color: var(--platinum);
 }
 
 .feature-card h3 {
-  color: var(--gold);
+  color: var(--platinum);
   margin-bottom: 12px;
 }
 
@@ -199,7 +203,7 @@ section {
 }
 
 .about {
-  background: #0c0c0c;
+  background: #111820;
   text-align: center;
 }
 
@@ -215,9 +219,9 @@ section {
 
 .offer {
   text-align: center;
-  background: linear-gradient(135deg, #171204, #080808);
-  border-top: 1px solid #30250d;
-  border-bottom: 1px solid #30250d;
+  background: linear-gradient(135deg, #252A30, #090B0E);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .offer h2 {
@@ -226,7 +230,7 @@ section {
 }
 
 .offer h2 span {
-  color: var(--gold);
+  color: var(--platinum);
 }
 
 .offer p {
@@ -240,7 +244,7 @@ section {
   padding: 30px;
   text-align: center;
   background: var(--surface);
-  border: 1px solid #292929;
+  border: 1px solid var(--border);
   border-radius: 10px;
 }
 
@@ -251,12 +255,12 @@ section {
 }
 
 .testimonial h4 {
-  color: var(--gold);
+  color: var(--platinum);
 }
 
 .contact {
   text-align: center;
-  background: #0c0c0c;
+  background: #111820;
 }
 
 .contact p {
@@ -267,13 +271,13 @@ section {
 footer {
   text-align: center;
   padding: 25px 8%;
-  border-top: 1px solid #292929;
+  border-top: 1px solid var(--border);
   color: var(--muted);
   font-size: 13px;
 }
 
 footer span {
-  color: var(--gold);
+  color: var(--platinum);
 }
 
 @media(max-width: 768px) {
@@ -291,10 +295,10 @@ footer span {
     top: 68px;
     left: 0;
     width: 100%;
-    background: #080808;
+    background: #090B0E;
     padding: 20px;
     flex-direction: column;
-    border-bottom: 1px solid #292929;
+    border-bottom: 1px solid var(--border);
   }
 
   nav.open {
