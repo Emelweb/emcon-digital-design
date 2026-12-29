@@ -1,21 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="A modern, responsive personal portfolio website template for freelancers and professionals.">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#090B0E">
 <title>Your Name | Personal Portfolio</title>
 
 <style>
 :root {
-  --bg: #050505;
-  --surface: #111111;
-  --gold: #d4af37;
-  --light: #f2d675;
-  --white: #f5f5f5;
-  --muted: #aaaaaa;
-  --border: #292929;
+  --bg: #090B0E;
+  --surface: #252A30;
+  --steel: #89939E;
+  --platinum: #D5D9DE;
+  --white: #FFFFFF;
+  --muted: #AAB2BB;
+  --border: #414851;
 }
 
 * {
@@ -42,7 +43,7 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 8%;
-  background: #080808;
+  background: #090B0E;
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
@@ -50,7 +51,7 @@ header {
 }
 
 .logo {
-  color: var(--gold);
+  color: var(--platinum);
   font-weight: bold;
   letter-spacing: 2px;
   font-size: 19px;
@@ -67,14 +68,14 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--gold);
+  color: var(--white);
 }
 
 .menu-btn {
   display: none;
   background: transparent;
-  color: var(--gold);
-  border: 1px solid var(--gold);
+  color: var(--platinum);
+  border: 1px solid var(--steel);
   padding: 7px 12px;
   font-size: 20px;
 }
@@ -84,7 +85,7 @@ nav a:hover {
   display: flex;
   align-items: center;
   padding: 90px 8%;
-  background: radial-gradient(circle at top right, #382b0d, #100d07 40%, #050505 75%);
+  background: radial-gradient(circle at top right, #303943, #111820 40%, #090B0E 75%);
 }
 
 .hero-content {
@@ -92,7 +93,7 @@ nav a:hover {
 }
 
 .tag {
-  color: var(--gold);
+  color: var(--steel);
   letter-spacing: 4px;
   font-size: 12px;
   font-weight: bold;
@@ -107,7 +108,7 @@ nav a:hover {
 
 .hero h1 span,
 .section-title span {
-  color: var(--gold);
+  color: var(--platinum);
 }
 
 .hero p {
@@ -120,21 +121,21 @@ nav a:hover {
 .btn {
   display: inline-block;
   padding: 12px 25px;
-  background: var(--gold);
-  color: #080808;
+  background: var(--platinum);
+  color: #090B0E;
   font-weight: bold;
   border-radius: 4px;
   margin: 5px 8px 5px 0;
 }
 
 .btn:hover {
-  background: var(--light);
+  background: var(--white);
 }
 
 .btn-outline {
   background: transparent;
-  border: 1px solid var(--gold);
-  color: var(--gold);
+  border: 1px solid var(--steel);
+  color: var(--platinum);
 }
 
 section {
@@ -172,10 +173,10 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #211a09, #111);
-  border: 1px solid var(--gold);
+  background: linear-gradient(135deg, #303943, #111820);
+  border: 1px solid var(--steel);
   border-radius: 10px;
-  color: var(--gold);
+  color: var(--platinum);
   font-size: 24px;
   font-weight: bold;
   text-align: center;
@@ -200,13 +201,13 @@ section {
 
 .skill:hover,
 .project:hover {
-  border-color: var(--gold);
+  border-color: var(--steel);
   transform: translateY(-4px);
 }
 
 .skill h3,
 .project h3 {
-  color: var(--gold);
+  color: var(--platinum);
   margin-bottom: 10px;
 }
 
@@ -218,7 +219,7 @@ section {
 
 .contact {
   text-align: center;
-  background: linear-gradient(135deg, #191304, #080808);
+  background: linear-gradient(135deg, #252A30, #090B0E);
 }
 
 .contact p {
@@ -235,7 +236,7 @@ footer {
 }
 
 footer span {
-  color: var(--gold);
+  color: var(--platinum);
 }
 
 @media(max-width: 768px) {
@@ -255,7 +256,7 @@ footer span {
     left: 0;
     width: 100%;
     padding: 20px;
-    background: #080808;
+    background: #090B0E;
     flex-direction: column;
     border-bottom: 1px solid var(--border);
   }
