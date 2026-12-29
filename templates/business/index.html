@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="Professional business website template by EMCON DIGITAL DESIGN.">
-  <title>[BUSINESS NAME] | Official Website</title>
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Acme Design Studio creates bespoke digital experiences, branding, and responsive websites for growing businesses.">
+  <title>Acme Design Studio | Official Website</title>
 
   <style>
     :root {
-      --bg: #080808;
-      --surface: #141414;
+      --bg: #050505;
+      --surface: #111111;
       --gold: #d4af37;
-      --light-gold: #f4df96;
-      --white: #f7f7f7;
-      --muted: #aaa;
-      --border: rgba(212,175,55,.2);
+      --gold-light: #f5df91;
+      --light: #f2d675;
+      --white: #f5f5f5;
+      --muted: #aaaaaa;
+      --border: #292929;
     }
 
     * {
@@ -39,6 +40,20 @@
     a {
       color: inherit;
       text-decoration: none;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 10px;
+      z-index: 200;
+      padding: 10px 15px;
+      background: var(--gold);
+      color: #050505;
+    }
+
+    .skip-link:focus {
+      left: 10px;
     }
 
     .header {
@@ -146,7 +161,7 @@
     }
 
     .btn:hover {
-      background: var(--light-gold);
+      background: var(--gold-light);
       color: #080808;
       transform: translateY(-3px);
     }
@@ -181,7 +196,7 @@
     }
 
     .about-text h3 {
-      color: var(--light-gold);
+      color: var(--gold-light);
       font-size: 25px;
       margin-bottom: 15px;
     }
@@ -350,6 +365,17 @@
       }
     }
 
+    @media (max-width: 360px) {
+      .hero {
+        min-height: 60vh;
+        padding: 40px 5%;
+      }
+
+      .btn {
+        padding: 11px 18px;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -364,13 +390,10 @@
 
 <body>
 
-<!-- CLIENT CUSTOMIZATION:
-     Replace all text inside [BRACKETS].
-     Replace sample images with authorized business photos.
--->
+<a href="#home" class="skip-link">Skip to main content</a>
 
 <header class="header">
-  <a href="#home" class="logo">[BUSINESS NAME]</a>
+  <a href="#home" class="logo">Acme Design Studio</a>
 
   <button class="menu-btn"
     aria-label="Toggle navigation"
@@ -392,13 +415,12 @@
 
   <section class="hero" id="home">
     <div class="hero-content">
-      <span class="eyebrow">WELCOME TO OUR BUSINESS</span>
+      <span class="eyebrow">WELCOME TO ACME DESIGN STUDIO</span>
 
       <h1>Experience <span>Excellence</span></h1>
 
       <p>
-        [WRITE A SHORT AND ATTRACTIVE INTRODUCTION
-        ABOUT YOUR BUSINESS AND WHAT YOU OFFER.]
+        Welcome to Acme Design Studio, where creativity meets functionality. We craft bespoke digital experiences that elevate your brand and engage your audience.
       </p>
 
       <a href="#services" class="btn primary">Explore Services</a>
@@ -412,17 +434,15 @@
     <div class="about-grid">
       <img
         src="https://placehold.co/700x500/171717/d4af37?text=Business+Photo"
-        alt="Business photo"
+        alt="Acme Design Studio business workspace"
         class="about-image"
         loading="lazy">
 
       <div class="about-text">
-        <h3>[BUSINESS NAME]</h3>
+        <h3>Creative Solutions for Growing Brands</h3>
 
         <p>
-          [WRITE YOUR BUSINESS STORY HERE.
-          Describe your company, experience, mission,
-          values, and what makes your business different.]
+          Acme Design Studio was founded in 2010 by a team of passionate designers and developers. Over the past decade, we have helped over 150 clients establish a powerful online presence through innovative web solutions, branding, and digital marketing.
         </p>
       </div>
     </div>
@@ -434,18 +454,18 @@
     <div class="service-grid">
 
       <article class="service-card">
-        <h3>[SERVICE ONE]</h3>
-        <p>[Describe your first service and its benefits.]</p>
+        <h3>Brand Identity</h3>
+        <p>Build a memorable brand with cohesive visuals, thoughtful design, and a clear identity that connects with your audience.</p>
       </article>
 
       <article class="service-card">
-        <h3>[SERVICE TWO]</h3>
-        <p>[Describe your second service and its benefits.]</p>
+        <h3>Web Design</h3>
+        <p>Get a responsive, user-friendly website designed to showcase your business and turn visitors into customers.</p>
       </article>
 
       <article class="service-card">
-        <h3>[SERVICE THREE]</h3>
-        <p>[Describe your third service and its benefits.]</p>
+        <h3>Digital Marketing</h3>
+        <p>Reach the right audience with practical digital strategies that strengthen your online presence and support business growth.</p>
       </article>
 
     </div>
@@ -457,19 +477,19 @@
     <div class="gallery-grid">
       <img
         src="https://placehold.co/600x400/171717/d4af37?text=Photo+One"
-        alt="Business gallery photo one"
+        alt="Acme Design Studio project one"
         class="gallery-item"
         loading="lazy">
 
       <img
         src="https://placehold.co/600x400/171717/d4af37?text=Photo+Two"
-        alt="Business gallery photo two"
+        alt="Acme Design Studio project two"
         class="gallery-item"
         loading="lazy">
 
       <img
         src="https://placehold.co/600x400/171717/d4af37?text=Photo+Three"
-        alt="Business gallery photo three"
+        alt="Acme Design Studio project three"
         class="gallery-item"
         loading="lazy">
     </div>
@@ -480,11 +500,10 @@
 
     <div class="testimonial">
       <p>
-        "[ADD A REAL CUSTOMER REVIEW HERE,
-        WITH THE CUSTOMER'S PERMISSION.]"
+        "Working with Acme Design Studio transformed our online presence – the design is sleek, user-friendly, and our traffic increased by 40% within two months."
       </p>
 
-      <h3>[CUSTOMER NAME]</h3>
+      <h3>Maria Chen</h3>
     </div>
   </section>
 
@@ -494,13 +513,13 @@
     <div class="contact-box">
       <p>Have questions or want to learn more about our services?</p>
 
-      <p>Email: <a href="mailto:[BUSINESS EMAIL]">[BUSINESS EMAIL]</a></p>
+      <p>Email: <a href="mailto:contact@acedesign.com">contact@acedesign.com</a></p>
 
-      <p>Phone: [BUSINESS PHONE]</p>
+      <p>Phone: (555) 123-4567</p>
 
-      <p>Location: [BUSINESS ADDRESS]</p>
+      <p>Location: 123 Creative Ave, Design City, DC 12345</p>
 
-      <a href="mailto:[BUSINESS EMAIL]" class="btn primary">
+      <a href="mailto:contact@acedesign.com?subject=Business%20Inquiry" class="btn primary">
         Send an Inquiry
       </a>
     </div>
@@ -509,7 +528,7 @@
 </main>
 
 <footer class="footer">
-  <p>© <span id="year"></span> [BUSINESS NAME]. All rights reserved.</p>
+  <p>© <span id="year"></span> Acme Design Studio. All rights reserved.</p>
   <p>Website designed by EMCON DIGITAL DESIGN.</p>
 </footer>
 
