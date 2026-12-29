@@ -1,11 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="EMCON DIGITAL DESIGN offers professional, responsive and customizable website templates for individuals and businesses.">
+<meta name="description" content="EMCON DIGITAL DESIGN offers professional website creation services, responsive website templates, and digital design solutions.">
 <meta name="theme-color" content="#050505">
-<title>EMCON DIGITAL DESIGN | Website Templates</title>
+<title>EMCON DIGITAL DESIGN | Website Design Services</title>
 <style>
 :root {
   --bg:#050505; --surface:#111111; --gold:#d4af37;
@@ -48,12 +49,12 @@ section { padding:85px 8%; }
 .section-title { text-align:center; margin-bottom:45px; }
 .section-title h2 { font-size:35px; margin-bottom:10px; }
 .section-title p { color:var(--muted); }
-.templates-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:25px; }
-.template-card {
+.templates-grid,.pricing-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:25px; }
+.template-card,.price-card {
   background:var(--surface); border:1px solid var(--border);
   border-radius:10px; overflow:hidden; transition:.3s;
 }
-.template-card:hover { border-color:var(--gold); transform:translateY(-5px); }
+.template-card:hover,.price-card:hover { border-color:var(--gold); transform:translateY(-5px); }
 .template-preview {
   height:190px; display:flex; justify-content:center; align-items:center;
   background:linear-gradient(135deg,#1e1809,#080808);
@@ -64,6 +65,20 @@ section { padding:85px 8%; }
 .template-info h3 { color:var(--gold); font-size:21px; margin-bottom:10px; }
 .template-info p { color:var(--muted); font-size:14px; margin-bottom:20px; }
 .template-info .btn { font-size:13px; }
+.pricing { background:#0c0c0c; }
+.pricing-grid { grid-template-columns:repeat(3,1fr); align-items:stretch; }
+.price-card { padding:28px 22px; }
+.price-card h3 { color:var(--gold); font-size:19px; min-height:55px; }
+.price { color:var(--gold); font-size:36px; font-weight:bold; margin:12px 0; }
+.price-card p { color:var(--muted); font-size:14px; margin-bottom:18px; }
+.price-card ul { list-style:none; margin:0 0 25px; }
+.price-card li { color:var(--white); font-size:14px; padding:7px 0; border-bottom:1px solid var(--border); }
+.price-card li::before { content:"✓ "; color:var(--gold); font-weight:bold; }
+.package-note { text-align:center; color:var(--muted); font-size:13px; margin-top:28px; }
+.terms { background:#080808; }
+.terms-content { max-width:850px; margin:auto; }
+.terms-content h3 { color:var(--gold); margin:20px 0 6px; }
+.terms-content p { color:var(--muted); font-size:14px; }
 .about { background:#0c0c0c; text-align:center; }
 .about-content { max-width:780px; margin:auto; }
 .about-content p { color:var(--muted); margin-bottom:20px; }
@@ -81,6 +96,7 @@ footer span { color:var(--gold); }
 
 @media(max-width:768px) {
   header { padding:16px 5%; }
+  .logo { font-size:15px; }
   .menu-btn { display:block; }
   nav {
     display:none; position:absolute; top:65px; left:0; width:100%;
@@ -88,7 +104,7 @@ footer span { color:var(--gold); }
     border-bottom:1px solid var(--border);
   }
   nav.open { display:flex; }
-  .templates-grid,.features-grid { grid-template-columns:1fr; }
+  .templates-grid,.features-grid,.pricing-grid { grid-template-columns:1fr; }
   section { padding:65px 6%; }
   .hero { min-height:520px; padding:75px 6%; }
   .btn { margin:5px; }
@@ -105,6 +121,7 @@ footer span { color:var(--gold); }
   <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
   <nav id="navigation">
     <a href="#home">Home</a>
+    <a href="#services">Services & Pricing</a>
     <a href="#templates">Templates</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -115,10 +132,84 @@ footer span { color:var(--gold); }
   <div class="hero-content">
     <div class="tag">Creative Digital Solutions</div>
     <h1>Build Your Online Presence With <span>Confidence.</span></h1>
-    <p>Professional, modern, and customizable website templates designed for freelancers, professionals, creators, and businesses.</p>
-    <a href="#templates" class="btn">Explore Templates</a>
-    <a href="#contact" class="btn btn-outline">Contact Us</a>
+    <p>Professional, modern, and customizable website designs for freelancers, professionals, creators, and businesses.</p>
+    <a href="#services" class="btn">Explore Our Services</a>
+    <a href="#templates" class="btn btn-outline">View Templates</a>
   </div>
+</section>
+
+<section class="pricing" id="services">
+  <div class="section-title">
+    <div class="tag">Our Website Services</div>
+    <h2>Services & <span>Pricing</span></h2>
+    <p>Choose a website package that matches your needs and budget.</p>
+  </div>
+
+  <div class="pricing-grid">
+
+    <div class="price-card">
+      <h3>PERSONAL PORTFOLIO WEBSITE</h3>
+      <div class="price">₱800</div>
+      <p>A professional online portfolio for individuals and freelancers.</p>
+      <ul>
+        <li>Personal introduction</li>
+        <li>About Me section</li>
+        <li>Skills and services</li>
+        <li>Projects and sample works</li>
+        <li>Contact information and links</li>
+        <li>Mobile-friendly layout</li>
+        <li>One minor revision</li>
+        <li>5–7 days estimated delivery</li>
+      </ul>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Order Now</a>
+    </div>
+
+    <div class="price-card">
+      <h3>BUSINESS WEBSITE</h3>
+      <div class="price">₱1,500</div>
+      <p>A professional online presence for small businesses and service providers.</p>
+      <ul>
+        <li>Homepage</li>
+        <li>About the business</li>
+        <li>Products and services</li>
+        <li>Gallery section</li>
+        <li>Contact information</li>
+        <li>Inquiry form integration</li>
+        <li>Mobile-friendly layout</li>
+        <li>One minor revision</li>
+        <li>5–7 days estimated delivery</li>
+      </ul>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Order Now</a>
+    </div>
+
+    <div class="price-card">
+      <h3>LANDING PAGE</h3>
+      <div class="price">₱1,000</div>
+      <p>A promotional page for products, services, and campaigns.</p>
+      <ul>
+        <li>Promotional headline</li>
+        <li>Product or service introduction</li>
+        <li>Features and benefits</li>
+        <li>Images and content</li>
+        <li>Call-to-action button</li>
+        <li>Contact or inquiry link</li>
+        <li>Mobile-friendly layout</li>
+        <li>One minor revision</li>
+        <li>5–7 days estimated delivery</li>
+      </ul>
+      <a class="btn" target="_blank" rel="noopener"
+      href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Order Now</a>
+    </div>
+
+  </div>
+
+  <p class="package-note">
+    All packages include one minor revision and an estimated delivery of 5–7 days.
+    Domain registration, premium hosting, and paid third-party services are not included.
+    Additional features may require a separate quotation.
+  </p>
 </section>
 
 <section id="templates">
@@ -167,6 +258,39 @@ footer span { color:var(--gold); }
   </div>
 </section>
 
+<section class="terms" id="terms">
+  <div class="terms-content">
+    <div class="section-title">
+      <div class="tag">Before You Order</div>
+      <h2>Customer <span>Terms</span></h2>
+    </div>
+
+    <h3>1. Project Payment</h3>
+    <p>A 50% down payment is required before project development begins. The remaining 50% is due before final website handover.</p>
+
+    <h3>2. Project Requirements</h3>
+    <p>Clients must provide the necessary text, images, logo, contact details, and business information.</p>
+
+    <h3>3. Revisions</h3>
+    <p>Each package includes one minor revision. Major redesigns, additional sections, and new features may require additional charges.</p>
+
+    <h3>4. Project Delivery</h3>
+    <p>Estimated delivery is 5–7 days after receipt of the down payment and complete project requirements. Delays in receiving materials or feedback may affect delivery.</p>
+
+    <h3>5. Domain and Hosting</h3>
+    <p>Free hosting options may be used when suitable. Custom domains, premium hosting, and paid third-party services are not included in package prices.</p>
+
+    <h3>6. Additional Services</h3>
+    <p>Work outside the selected package will be quoted separately and requires client approval.</p>
+
+    <h3>7. Final Handover</h3>
+    <p>The completed website will be reviewed with the client before final handover.</p>
+
+    <h3>8. Important Notice</h3>
+    <p>EMCON DIGITAL DESIGN provides website design and development services. We do not guarantee sales, website traffic, search rankings, or business results.</p>
+  </div>
+</section>
+
 <section class="about" id="about">
   <div class="about-content">
     <div class="tag">About Our Brand</div>
@@ -200,8 +324,9 @@ footer span { color:var(--gold); }
   <div class="tag">Let's Work Together</div>
   <div class="section-title"><h2>Ready to Build Your <span>Website?</span></h2></div>
   <p>Contact us to discuss your website requirements, customization needs, and project details.</p>
-  <a class="btn" href="mailto:barridoemil@gmail.com?subject=Website%20Inquiry&body=Hello%20EMCON%20DIGITAL%20DESIGN%2C%0A%0AI%20am%20interested%20in%20your%20website%20creation%20services.%0A%0AName%3A%0AWebsite%20Type%3A%0ABusiness%20or%20Personal%20Name%3A%0AProject%20Details%3A%0APreferred%20Completion%20Date%3A%0A%0AThank%20you.">Send an Inquiry</a>
-  <p style="margin-top:20px;">Or email us directly: <a href="mailto:barridoemil@gmail.com" style="color:#d4af37;">barridoemil@gmail.com</a></p>
+  <a class="btn" target="_blank" rel="noopener"
+  href="https://docs.google.com/forms/d/e/1FAIpQLSccdaOcxetBN2VsSmWsHxb2Av9gI4VxVkqnIl2xrCYxpv_Z_w/viewform?usp=header">Submit an Inquiry</a>
+  <p style="margin-top:20px;">Email: <a href="mailto:barridoemil@gmail.com" style="color:#d4af37;">barridoemil@gmail.com</a></p>
 </section>
 
 <footer>
